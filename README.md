@@ -3,7 +3,7 @@
 ![Interrogation room](./banner.svg)
 
 # Amr Asaad Ramadan
-### Software Test Engineer | Automation Testing | AI & LLM Testing
+### Automation Software Tester | Automation Testing | AI & LLM Testing
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-amrasaad-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/amrasaad)
 [![Email](https://img.shields.io/badge/Email-amroasaad1025%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:amroasaad1025@gmail.com)
