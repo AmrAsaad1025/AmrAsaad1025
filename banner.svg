@@ -9,7 +9,7 @@
 <text x="30" y="145" opacity="0"><animate attributeName="opacity" from="0" to="1" begin="3s" dur="0.1s" fill="freeze"/>&gt; Where were you when the bug was introduced?</text>
 <text x="30" y="180" opacity="0"><animate attributeName="opacity" from="0" to="1" begin="5s" dur="0.1s" fill="freeze"/>&gt; Did you test it, or did you just trust it?</text>
 <text x="30" y="225" fill="#f85149" opacity="0"><animate attributeName="opacity" from="0" to="1" begin="7s" dur="0.1s" fill="freeze"/>SUSPECT DETECTED. Calling the detective...</text>
-<text x="30" y="262" fill="#3fb950" opacity="0"><animate attributeName="opacity" from="0" to="1" begin="9s" dur="0.1s" fill="freeze"/>Amr Asaad | Software Test Engineer | I find bugs for a living.</text>
+<text x="30" y="262" fill="#3fb950" opacity="0"><animate attributeName="opacity" from="0" to="1" begin="9s" dur="0.1s" fill="freeze"/>Amr Asaad | Automation Software Tester | I find bugs for a living.</text>
 </g>
 <rect x="0" y="32" width="900" height="3" fill="#3fb950" opacity="0.6"><animate attributeName="y" values="32;297;32" dur="4s" repeatCount="indefinite"/></rect>
 </svg>
