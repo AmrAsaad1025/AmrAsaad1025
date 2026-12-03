@@ -59,9 +59,45 @@ Also: SoapUI, mobile testing (iOS and Android).
 - [**llm-eval-deepeval-demo**](https://github.com/AmrAsaad1025/llm-eval-deepeval-demo): LLM-as-a-Judge evaluation with DeepEval (faithfulness, hallucination, relevancy).
 - [**api-testing-newman-demo**](https://github.com/AmrAsaad1025/api-testing-newman-demo): REST API testing with Postman and Newman (auth, CRUD, negative cases) and CI.
 
+## Experience
+
+**Mid-Level Software Tester, qTech (Alqemam)** | May 2025 to present
+
+- Built and maintain an E2E automation framework in Playwright and TypeScript covering critical enterprise workflows against UI regressions.
+- Write BDD scenarios in Cucumber and UAT scripts for stakeholder sign-off; join requirement sessions and break features into testable tasks.
+- Built internal tooling that pairs a custom Azure DevOps MCP server (TypeScript) with Playwright to run the test cycle from user stories to logged results and linked bugs.
+- Evaluated a newly released LLM with DeepEval (LLM-as-a-Judge: Faithfulness, Hallucination, Answer Relevancy).
+- Introduced security testing mapped to OWASP ASVS and designed JMeter performance scenarios.
+- Root cause analysis across the data and API layers; reusable QA templates and HTML evidence dashboards.
+
+**Quality Assurance Engineer, Intlaq for ICT** | Nov 2023 to May 2025
+
+- Delivered the full automation suite for an integrated government hospital system on my own: Java, Selenium WebDriver, TestNG, Page Object Model.
+- Built a second framework in Playwright and TypeScript for end-to-end data flow across hospital and inventory modules.
+- API testing with Rest Assured, Postman and SOAPUI; performance testing with JMeter; backend validation with SQL.
+- Ran UAT with client representatives and combined QA with business analysis on healthcare and inventory requirements.
+- Managed defects in Jira within Agile/Scrum teams and shortened regression cycles.
+
+## Featured Case: AI-Driven Data Analytics Platform
+
+Quality assurance for a platform that produces AI-generated statistics.
+
+- Audited AI-generated figures against the source tables, with automated screenshot evidence for each result and every discrepancy raised as a documented bug.
+- Traced wrong output back to database columns left empty after upstream API changes.
+- Reconciled record counts across data layers and checked for duplicates with read-only SQL.
+- Built a mock server to simulate complex data synchronization and stress-test large datasets.
+- Validated AI logic and prompts on chatbot responses; found data integrity issues, SQL injection risks and authorization bypasses.
+- Designed test suites for AI edge cases, API behavior under rate limiting and multi-language validation.
+
+## Current Focus
+
+- Evaluating LLM output quality with LLM-as-a-Judge methods (DeepEval).
+- Building AI-assisted testing tooling on the Model Context Protocol with Claude Code.
+- Preparing for the ISTQB Foundation Level v4 exam.
+- Continuous integration with Git, GitHub and Jenkins.
+
 ## Case Notes
 
 > "A good tester doesn't ask *does it work?* They ask *how can I make it fail?*"
 
 Reach me on [LinkedIn](https://www.linkedin.com/in/amrasaad) or by email. Open to new QA automation roles.
-
