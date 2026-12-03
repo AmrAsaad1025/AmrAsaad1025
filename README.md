@@ -57,6 +57,7 @@ Also: SoapUI, mobile testing (iOS and Android).
 
 - [**playwright-ts-e2e-starter**](https://github.com/AmrAsaad1025/playwright-ts-e2e-starter): Playwright + TypeScript with Page Objects, fixtures, UI + API tests and CI.
 - [**llm-eval-deepeval-demo**](https://github.com/AmrAsaad1025/llm-eval-deepeval-demo): LLM-as-a-Judge evaluation with DeepEval (faithfulness, hallucination, relevancy).
+- [**api-testing-newman-demo**](https://github.com/AmrAsaad1025/api-testing-newman-demo): REST API testing with Postman and Newman (auth, CRUD, negative cases) and CI.
 
 ## Case Notes
 
