@@ -12,14 +12,14 @@
 
 ---
 
-## 🕵️ The Detective's File
+## The Detective's File
 
-- 🔍 About 3 years breaking software on purpose at **Alqemam qTech**, where I built and maintain a Playwright + TypeScript E2E framework.
-- 🤖 I test AI too: LLM evaluation with DeepEval, and a custom Azure DevOps MCP server paired with Playwright to drive the test cycle.
-- 🏥 Earlier: automated testing for a government hospital system and an inventory system, also acting as business analyst.
-- 🎓 BSc Mechatronics Engineering, Mansoura University. Claude Certified Architect (Foundations, 2026).
+- About 3 years breaking software on purpose at **Alqemam qTech**, where I built and maintain a Playwright + TypeScript E2E framework.
+- I test AI too: LLM evaluation with DeepEval, and a custom Azure DevOps MCP server paired with Playwright to drive the test cycle.
+- Earlier: automated testing for a government hospital system and an inventory system, also acting as business analyst.
+- BSc Mechatronics Engineering, Mansoura University. Claude Certified Architect (Foundations, 2026).
 
-## 🧰 Evidence Locker
+## Evidence Locker
 
 **Testing & automation**
 
@@ -49,17 +49,18 @@
 
 Also: SoapUI, mobile testing (iOS and Android).
 
-## 🏅 Credentials
+## Credentials
 
 ![Claude Certified Architect](https://img.shields.io/badge/Claude%20Certified%20Architect-Foundations%20(Anthropic%2C%202026)-D97757?style=flat-square)
 
-## 🗂️ Featured Evidence
+## Featured Evidence
 
 - [**playwright-ts-e2e-starter**](https://github.com/AmrAsaad1025/playwright-ts-e2e-starter): Playwright + TypeScript with Page Objects, fixtures, UI + API tests and CI.
 - [**llm-eval-deepeval-demo**](https://github.com/AmrAsaad1025/llm-eval-deepeval-demo): LLM-as-a-Judge evaluation with DeepEval (faithfulness, hallucination, relevancy).
 
-## 📌 Case Notes
+## Case Notes
 
 > "A good tester doesn't ask *does it work?* They ask *how can I make it fail?*"
 
-📫 Reach me on [LinkedIn](https://www.linkedin.com/in/amrasaad) or by email. Open to new QA automation roles.
+Reach me on [LinkedIn](https://www.linkedin.com/in/amrasaad) or by email. Open to new QA automation roles.
+
